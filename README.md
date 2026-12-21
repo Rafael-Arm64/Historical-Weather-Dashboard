@@ -3,7 +3,7 @@
 A responsive, interactive weather application that retrieves and analyzes historical data from the Open-Meteo API. This dashboard provides users with visual trends and detailed statistical breakdowns for temperature, wind speed, and precipitation probability.
 
 🚀 Live Demo
-[Historical Weather Dashboard](https://25-bowd-18.course.tamk.cloud/weather_dashboard/index.html).
+[Historical Weather Dashboard](Currently down).
 
 ✨ Features
 1. Multi-View Navigation
